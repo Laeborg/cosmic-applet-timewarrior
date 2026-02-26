@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Timewarrior
+Comment=Timewarrior and Taskwarrior applet for COSMIC
+Type=Application
+Icon=com.laeborg.CosmicAppletTimewarrior
+Exec=cosmic-applet-timewarrior
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC;Timewarrior;Taskwarrior;Time;Task;
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
+MimeType=
